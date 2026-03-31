@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar-background: var(--sidebar-background);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-inter: 'Inter', sans-serif;
+}
+
+:root {
+  --radius: 0.625rem;
+  --font-inter: 'Inter', sans-serif;
+
+  /* Emerald primary */
+  --primary: oklch(0.696 0.17 162.48);
+  --primary-foreground: oklch(1 0 0);
+
+  /* Backgrounds */
+  --background: oklch(0.985 0.002 247.84);
+  --foreground: oklch(0.145 0.005 247.84);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0.005 247.84);
+
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0.005 247.84);
+
+  /* Sidebar dark */
+  --sidebar-background: oklch(0.21 0.006 247.84);
+  --sidebar-foreground: oklch(0.925 0.004 264.53);
+
+  /* Secondary / Muted */
+  --secondary: oklch(0.96 0.003 264.53);
+  --secondary-foreground: oklch(0.245 0.006 264.53);
+
+  --muted: oklch(0.96 0.003 264.53);
+  --muted-foreground: oklch(0.556 0.016 264.53);
+
+  --accent: oklch(0.96 0.003 264.53);
+  --accent-foreground: oklch(0.245 0.006 264.53);
+
+  /* Destructive */
+  --destructive: oklch(0.577 0.245 27.33);
+  --destructive-foreground: oklch(1 0 0);
+
+  /* Borders & Ring */
+  --border: oklch(0.922 0.004 264.53);
+  --input: oklch(0.922 0.004 264.53);
+  --ring: oklch(0.696 0.17 162.48);
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

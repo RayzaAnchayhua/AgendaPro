@@ -1,0 +1,53 @@
+{
+  "name": "Appointment",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "ID do cliente"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Nome do cliente (desnormalizado)"
+    },
+    "service_id": {
+      "type": "string",
+      "description": "ID do serviço"
+    },
+    "service_name": {
+      "type": "string",
+      "description": "Nome do serviço (desnormalizado)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Data no formato YYYY-MM-DD"
+    },
+    "time": {
+      "type": "string",
+      "description": "Horário de início HH:mm"
+    },
+    "end_time": {
+      "type": "string",
+      "description": "Horário de término HH:mm"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Duração em minutos"
+    },
+    "price": {
+      "type": "number",
+      "description": "Preço cobrado"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["agendado", "concluido", "cancelado"],
+      "description": "Status do agendamento"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Observações"
+    }
+  },
+  "required": ["client_id", "service_id", "date", "time", "status"]
+}
